@@ -1,0 +1,14 @@
+<configuration>
+    <input>
+        <net-file value="../xml/grid.net.xml"/>
+        <route-files value="../xml/baseline.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="21600"/>   <!-- 6小时 -->
+    </time>
+    <output>
+        <fcd-output value="../output/baseline_fcd.xml"/>
+        <device.fcd.period value="60"/>   <!-- 每60秒输出一次所有车辆位置 -->
+    </output>
+</configuration>

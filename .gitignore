@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+
+# IDE
+.idea/workspace.xml
+.idea/shelf/
+
+# Output (generated)
+output/
