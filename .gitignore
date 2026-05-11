@@ -8,6 +8,3 @@ __pycache__/
 # IDE
 .idea/workspace.xml
 .idea/shelf/
-
-# Output (generated)
-output/
